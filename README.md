@@ -1,7 +1,8 @@
-# spend-scope-about
+# net-worthy-about
 
-Public description and privacy policy for **spend-scope**, a self-hosted personal
-household spending analyzer. Served via GitHub Pages; the URL is what Plaid's app
-profile (application website + privacy policy) points at.
+Public description and privacy policy for **net-worthy**, a self-hosted personal
+net-worth dashboard, and its companion tool **spend-scope**, a household spending
+analyzer. Served via GitHub Pages; the URL is what Plaid's app profile (application
+website + privacy policy) points at.
 
-The application itself is not public.
+The applications themselves are not public.

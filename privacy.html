@@ -3,34 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>spend-scope &mdash; Privacy Policy</title>
+<title>net-worthy &mdash; Privacy Policy</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 
-<p class="back"><a href="index.html">&larr; spend-scope</a></p>
+<p class="back"><a href="index.html">&larr; net-worthy</a></p>
 
 <h1>Privacy Policy</h1>
 <p class="updated">Last updated: August 25, 2026</p>
 
 <h2>Who this covers</h2>
 <p>
-  spend-scope is a personal, non-commercial application operated by Roy Lou
-  (<a href="mailto:roylou@gmail.com">roylou@gmail.com</a>) for his own household. It
-  has no customers and no users other than its operator. The only personal and
-  financial data it processes belongs to the operator and his immediate family, who
+  This policy covers <strong>net-worthy</strong>, a personal net-worth dashboard, and
+  <strong>spend-scope</strong>, a companion household spending analyzer. Both are
+  personal, non-commercial applications operated by Roy Lou
+  (<a href="mailto:roylou@gmail.com">roylou@gmail.com</a>) for his own household, on the
+  same hardware, from the same account data.
+</p>
+<p>
+  They have no customers and no users other than their operator. The only personal and
+  financial data they process belongs to the operator and his immediate family, who
   provide it knowingly and can withdraw it at any time.
 </p>
 
 <h2>What data is processed</h2>
 <ul>
-  <li>Bank and credit-card statements that the operator downloads or receives by email.</li>
-  <li>Account names, account balances, and transaction history (date, amount, currency,
-      merchant description) retrieved from financial institutions the operator has
-      connected.</li>
-  <li>Historical currency exchange rates from public sources, used to convert foreign
-      transactions.</li>
+  <li>Account names, account balances, and holdings at the operator's own brokerages,
+      banks, and exchanges.</li>
+  <li>Transaction history (date, amount, currency, merchant or security description)
+      for those accounts.</li>
+  <li>Bank and credit-card statements that the operator downloads or receives by
+      email.</li>
+  <li>Balances for accounts with no automated interface, entered by hand by the
+      operator.</li>
+  <li>Market prices and historical currency exchange rates from public sources, used to
+      value holdings and convert foreign amounts.</li>
 </ul>
 <p>
   No data belonging to any other person is collected, and no data is collected from
@@ -39,17 +48,17 @@
 
 <h2>How it is used</h2>
 <p>
-  Solely to categorize the operator's own spending and produce spending and retirement
-  reports for the operator's own review. The data is not used for advertising, scoring,
-  profiling, model training, or any automated decision-making, and it is not used to
-  provide a service to anyone else.
+  Solely to compute the operator's own net worth and to categorize the operator's own
+  spending, for the operator's own review. The data is not used for advertising,
+  scoring, profiling, model training, or any automated decision-making, and it is not
+  used to provide a service to anyone else.
 </p>
 
 <h2>Where it is stored</h2>
 <p>
-  On hardware owned and physically controlled by the operator, at his home. Statement
-  files, the normalized transaction dataset, and generated reports live on that machine
-  only. The application is not exposed to the public internet and is reachable only
+  On hardware owned and physically controlled by the operator, at his home. The account
+  database, statement files, and generated dashboards and reports live on that machine
+  only. Neither application is exposed to the public internet; both are reachable only
   over the operator's own private network.
 </p>
 
@@ -57,42 +66,49 @@
 <p>
   Data is never sold, rented, or shared. It is not disclosed to any third party, with
   no exceptions other than a valid legal obligation. There are no analytics,
-  advertising, or tracking services in the application or on this website.
+  advertising, or tracking services in either application or on this website.
 </p>
 
 <h2>Plaid</h2>
 <p>
-  For accounts held at U.S. institutions, spend-scope uses
+  For accounts held at U.S. institutions, net-worthy uses
   <a href="https://plaid.com" rel="noopener">Plaid Inc.</a> to connect to the
-  operator's own accounts and retrieve balances and transaction history. Plaid handles
-  the authentication with the financial institution; spend-scope never sees or stores
-  the operator's online-banking credentials. Plaid's handling of that data is governed
-  by the <a href="https://plaid.com/legal/#end-user-privacy-policy" rel="noopener">Plaid
-  End User Privacy Policy</a>.
+  operator's own accounts and retrieve balances, holdings, and transaction history.
+  Plaid handles the authentication with the financial institution; the applications
+  never see or store the operator's online-banking credentials. Plaid's handling of
+  that data is governed by the
+  <a href="https://plaid.com/legal/#end-user-privacy-policy" rel="noopener">Plaid End
+  User Privacy Policy</a>.
 </p>
 <p>
-  Access is read-only: spend-scope can read balances and transactions, and cannot
-  initiate transfers, payments, or any other movement of funds. Connections can be
-  reviewed and revoked at any time through
+  Access is read-only: the applications can read balances, holdings, and transactions,
+  and cannot initiate transfers, payments, or any other movement of funds. Connections
+  can be reviewed and revoked at any time through
   <a href="https://my.plaid.com" rel="noopener">Plaid Portal</a> or through the
   financial institution directly.
+</p>
+<p>
+  Accounts not reachable through Plaid are connected using each institution's own
+  official read-only interface, under credentials issued to the operator and scoped to
+  read access only.
 </p>
 
 <h2>Retention and deletion</h2>
 <p>
-  Data is retained for as long as it is useful for year-over-year comparison, and is
-  deleted whenever the operator chooses. Because everything is stored locally,
-  deletion is immediate and complete: removing the local data directory removes all of
-  it. Revoking a Plaid connection stops any further retrieval and, via Plaid Portal,
-  also deletes the associated data held by Plaid.
+  Data is retained for as long as it is useful for tracking net worth over time and for
+  year-over-year spending comparison, and is deleted whenever the operator chooses.
+  Because everything is stored locally, deletion is immediate and complete: removing
+  the local data directory removes all of it. Revoking a Plaid connection stops any
+  further retrieval and, via Plaid Portal, also deletes the associated data held by
+  Plaid.
 </p>
 
 <h2>Security</h2>
 <p>
-  Access to the machine and to the application is limited to the operator. The
-  application listens only on the local host and on the operator's private network; it
-  is not published to the public internet. Credentials and statement passwords are kept
-  outside the source code, in files readable only by the operator's account.
+  Access to the machine and to both applications is limited to the operator. They
+  listen only on the local host and on the operator's private network, and are not
+  published to the public internet. Credentials, access tokens, and statement passwords
+  are kept outside the source code, in files readable only by the operator's account.
 </p>
 
 <h2>Changes</h2>

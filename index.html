@@ -3,55 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>spend-scope</title>
+<title>net-worthy</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 
-<h1>spend-scope</h1>
-<p class="tagline">A self-hosted tool for analyzing my own household spending.</p>
+<h1>net-worthy</h1>
+<p class="tagline">A self-hosted dashboard for tracking my own net worth.</p>
 
 <h2>What it is</h2>
 <p>
-  spend-scope is a personal, non-commercial application that I built and run for
-  myself. It collects my own bank and credit-card statements, normalizes them into a
-  single dataset, categorizes the transactions according to rules I write by hand, and
-  renders a one-page interactive report showing where my household's money goes over
-  the year.
+  net-worthy is a personal, non-commercial application that I built and run for myself.
+  Once a day it pulls balances, holdings, and transaction history from my own brokerage
+  and bank accounts, stores them in a local database, and renders a web dashboard
+  showing my total net worth &mdash; switchable between USD and TWD &mdash; together
+  with how each account is performing over time.
 </p>
 <p>
   It is not a product and it is not offered to anyone else. There are no other users,
-  no accounts to sign up for, and no service to purchase. The only person whose
-  financial data it touches is me and my immediate family.
+  no accounts to sign up for, and no service to purchase. The only financial data it
+  touches belongs to me and my immediate family.
 </p>
 
-<h2>How it runs</h2>
+<h2>spend-scope</h2>
 <p>
-  The application runs on hardware I own, at home. It is not published to the public
-  internet; it is reachable only from my own private network. All statements,
-  transaction data, and generated reports are stored on that machine and are never
-  uploaded to a third party or shared with anyone.
+  spend-scope is a companion tool in the same personal toolkit, run by me on the same
+  machine. Where net-worthy answers "what am I worth", spend-scope answers "where does
+  the money go": it reads my bank and credit-card statements, normalizes them into a
+  single dataset, categorizes the transactions according to rules I write by hand, and
+  renders a one-page annual report of my household's spending.
+</p>
+<p>
+  The two share the same operator, the same hardware, and the same underlying account
+  data, and they are covered by the same privacy policy. Transaction history retrieved
+  from my accounts may be used by either tool.
 </p>
 
-<h2>Connecting bank accounts</h2>
+<h2>How they run</h2>
 <p>
-  Some of my accounts are with U.S. institutions that publish transactions through
-  <a href="https://plaid.com" rel="noopener">Plaid</a>. For those, spend-scope uses
-  Plaid to read my own account balances and transaction history, so that I do not have
-  to download statements by hand every month. I authorize each connection myself,
-  through my bank's own login page, and I can revoke it at any time from
-  <a href="https://my.plaid.com" rel="noopener">Plaid Portal</a> or from my bank.
+  Both applications run on hardware I own, at home. Neither is published to the public
+  internet; they are reachable only from my own private network. All account data and
+  generated reports are stored on that machine and are never uploaded to a third party
+  or shared with anyone.
+</p>
+
+<h2>Connecting accounts</h2>
+<p>
+  Some of my accounts are with U.S. institutions that publish data through
+  <a href="https://plaid.com" rel="noopener">Plaid</a>. For those, net-worthy uses
+  Plaid to read my own balances, holdings, and transaction history, so that I do not
+  have to log in and download statements by hand every month. I authorize each
+  connection myself, through my institution's own login page, and I can revoke it at
+  any time from <a href="https://my.plaid.com" rel="noopener">Plaid Portal</a> or from
+  the institution directly.
 </p>
 <p>
-  spend-scope only ever reads data. It cannot move money, open accounts, or make
+  Other accounts are connected through each institution's own official read-only
+  interface, and accounts that offer no interface at all are entered by hand.
+</p>
+<p>
+  Access is read-only throughout. Neither tool can move money, open accounts, or make
   payments.
 </p>
 
 <h2>Privacy</h2>
 <p>
   See the <a href="privacy.html">privacy policy</a> for what data is collected, where
-  it is stored, and how to delete it.
+  it is stored, and how to delete it. It covers both net-worthy and spend-scope.
 </p>
 
 <h2>Contact</h2>
